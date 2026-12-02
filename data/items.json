@@ -12,8 +12,12 @@
     "buy_price": 200,
     "sell_price": 100,
     "description": "Dispositivo con diseño capsular que captura Pokémon salvajes. Se lanza como una bola contra el blanco.",
-    "effect": "Una Pokébola, en Hispanoamérica, o Poké Ball, en España (Poké Ball en inglés;  モンスターボール Monster Ball en japonés), también conocida abreviadamente como bola, en Hispanoamérica, o ball, en España, es un objeto diseñado para servir dos funciones básicas en el mundo Pokémon, almacenar y transportar Pokémon en el bolsillo de los entrenadores, lo cual hace posible la captura de Pokémon. De ahí viene el nombre japonés de Pokémon: \"Pocket Monsters\" (monstruos de bolsillo).",
-    "locations": []
+    "effect": "Aplica un multiplicador base estándar de x1,0 sobre el ratio de captura del Pokémon salvaje sin condiciones adicionales.",
+    "locations": [
+      "Disponible en todas las Tiendas Pokémon de todas las regiones desde el inicio de la aventura (200₽).",
+      "Al comprar 10 unidades juntas en una tienda (a partir de Gen III), recibes 1 Honor Ball de regalo."
+    ],
+    "collector_notes": "Es la Ball clásica por excelencia; se hereda al criar si la madre (o el padre con Ditto) la lleva equipada."
   },
   {
     "id": "OBJ-01-002",
@@ -28,8 +32,12 @@
     "buy_price": 600,
     "sell_price": 300,
     "description": "Poké Ball de alto rendimiento. Tiene un índice de captura superior al de la Poké Ball.",
-    "effect": "La Superbola, en Hispanoamérica, o Super Ball, en España (Great Ball en inglés; スーパーボール Super Ball en japonés), llamada Superball antes de la quinta generación, es un tipo de Poké Ball introducida en la primera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador fijo de x1,5 sobre el ratio de captura del objetivo, mejorando un 50% la probabilidad respecto a una Poké Ball normal.",
+    "locations": [
+      "En venta en Tiendas Pokémon tras conseguir entre 2 y 3 medallas de gimnasio (600₽).",
+      "Frecuente como objeto oculto en rutas intermedias y recompensa de entrenadores."
+    ],
+    "collector_notes": "Se hereda mediante crianza normalmente. Destaca por sus franjas azules y relieve rojo superior."
   },
   {
     "id": "OBJ-01-003",
@@ -44,8 +52,12 @@
     "buy_price": 800,
     "sell_price": 400,
     "description": "Poké Ball de rendimiento superior. Tiene un índice de captura mayor al de la Super Ball.",
-    "effect": "La Ultrabola, en Hispanoamérica, o Ultra Ball, en España (Ultra Ball en inglés; ハイパーボール Hyper Ball en japonés), llamada Ultraball antes de la sexta generación, es un tipo de Pokébola/Poké Ball introducida en la primera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador fijo de x2,0 sobre el ratio de captura, duplicando la eficacia base de una Poké Ball convencional.",
+    "locations": [
+      "En venta en Tiendas Pokémon avanzadas tras obtener entre 5 y 6 medallas (800₽).",
+      "Recompensa habitual en zonas finales, Calle Victoria y niveles altos de incursiones."
+    ],
+    "collector_notes": "Es la Ball estándar comprable más potente para capturas generales sin depender de condiciones de combate."
   },
   {
     "id": "OBJ-01-004",
@@ -60,8 +72,12 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "La Poké Ball definitiva. Captura cualquier Pokémon salvaje y no falla nunca.",
-    "effect": "La Masterbola, en Hispanoamérica, o Master Ball, en España (Master Ball en inglés; マスターボール Master Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la primera generación.",
-    "locations": []
+    "effect": "Captura al Pokémon salvaje sin fallar jamás (multiplicador efectivo de x255), saltándose el cálculo de probabilidad y los giros de captura.",
+    "locations": [
+      "Se obtiene generalmente una única unidad por partida durante la historia principal (Silph S.A., guarida del equipo villano o regalo del Profesor).",
+      "Posible premio mayor en la Lotería ID si coinciden los 5 dígitos con el ID de un Pokémon intercambiado."
+    ],
+    "collector_notes": "Nunca se hereda al criar: las crías nacidas de un Pokémon en Master Ball saldrán siempre en una Poké Ball normal."
   },
   {
     "id": "OBJ-01-005",
@@ -76,8 +92,12 @@
     "buy_price": 0,
     "sell_price": 1500,
     "description": "Poké Ball especial utilizada en lugares como la Zona Safari de Kanto y el Gran Pantano de Sinnoh.",
-    "effect": "La Safaribola, en Hispanoamérica, o Safari Ball, en España (Safari Ball en inglés; サファリボール Bola Safari en japonés), es un tipo de Pokébola/Poké Ball introducida en la primera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador fijo de x1,5 sobre el ratio de captura. Originalmente solo podía lanzarse dentro de las Zonas Safari.",
+    "locations": [
+      "Entregada en lotes de 30 unidades al pagar la entrada en las Zonas Safari (Kanto, Johto, Hoenn y Sinnoh).",
+      "En juegos modernos (Espada/Escudo y Escarlata/Púrpura) puede fabricarse mediante el Cramobot o conseguirse en la Impresora de Objetos."
+    ],
+    "collector_notes": "Muy apreciada por coleccionistas de 'Apriballs/Safari Balls' al combinar su camuflaje con Pokémon de tipo Planta, Bicho o Tierra."
   },
   {
     "id": "OBJ-01-006",
@@ -92,8 +112,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás que funciona mejor cuanto menor sea el nivel del Pokémon salvaje en relación con el del Pokémon propio.",
-    "effect": "La Nivelabola, en Hispanoamérica, o Nivel Ball, en España (Level Ball en inglés; レベルボール Level Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Calcula su multiplicador comparando el nivel de tu Pokémon activo frente al del salvaje: x1 (si el tuyo es menor o igual), x2 (si lo supera), x4 (si al menos lo duplica) y x8 (si es cuatro veces mayor o más).",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea (Johto) entregándole un Bonguri Rojo.",
+      "En entregas recientes se consigue en subastas de Pueblo Marinada, recompensas de Pokédex o la Impresora de Objetos."
+    ],
+    "collector_notes": "Ideal para capturar Pokémon de nivel bajo con un equipo de nivel alto sin necesidad de debilitarlos."
   },
   {
     "id": "OBJ-01-007",
@@ -108,8 +132,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con los Pokémon que viven en el agua.",
-    "effect": "La Señuelobola, en Hispanoamérica, o Cebo Ball, en España (Lure Ball en inglés; ルアーボール Lure Ball  en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x4,0 (x5,0 en séptima generación) si el Pokémon salvaje ha aparecido usando una caña de pescar. En cualquier otro encuentro su eficacia es de x1,0.",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Azul.",
+      "Disponible mediante recompensas de Liga, subastas o el Cramobot en generaciones modernas."
+    ],
+    "collector_notes": "Su efecto visual al abrirse libera burbujas azules, siendo la favorita para Pokémon de tipo Agua."
   },
   {
     "id": "OBJ-01-008",
@@ -124,8 +152,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta que funciona especialmente bien a la hora de atrapar Pokémon de mucho peso.",
-    "effect": "La Pesabola, en Hispanoamérica, o Peso Ball, en España (Heavy Ball en inglés; ヘビーボール Heavy Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Modifica directamente el ratio base sumando o restando puntos según el peso del Pokémon: -20 (menos de 100 kg), +0 (100-199,9 kg), +20 (200-299,9 kg) y +30 (300 kg o más).",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Negro.",
+      "Obtenible mediante eventos, subastas y fabricación en generaciones recientes."
+    ],
+    "collector_notes": "Es una de las pocas Balls capaces de capturar con alta eficacia a legendarios muy pesados (como Groudon, Snorlax o Regigigas) a pesar de su bajo ratio base."
   },
   {
     "id": "OBJ-01-009",
@@ -140,8 +172,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con Pokémon del sexo opuesto al del Pokémon propio.",
-    "effect": "La Amorbola, en Hispanoamérica, o Amor Ball, en España (Love Ball en inglés; ラブラブボール Bola Amorosa en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Aplica un enorme multiplicador de x8,0 si el Pokémon salvaje es exactamente de la misma especie y del género opuesto al de tu Pokémon en combate. De lo contrario es x1,0.",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Rosa.",
+      "Muy cotizada en subastas y recompensas de Pokédex de entregas modernas."
+    ],
+    "collector_notes": "No funciona con Pokémon sin género (como Magnemite o Beldum) ni entre ejemplares del mismo sexo."
   },
   {
     "id": "OBJ-01-010",
@@ -156,8 +192,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás que hace más amistosos a los Pokémon salvajes inmediatamente tras capturarlos.",
-    "effect": "La Amigobola, en Hispanoamérica, o Amigo Ball, en España (Friend Ball en inglés; フレンドボール Friend Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Tiene un multiplicador de captura estándar de x1,0, pero fija inmediatamente la amistad base del Pokémon capturado en 200 puntos (150 en Gen VIII+), acelerando evoluciones por felicidad.",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Verde.",
+      "Recompensa de coleccionismo en Alola, Galar y Paldea."
+    ],
+    "collector_notes": "La mejor opción para capturar Pokémon que evolucionan por amistad (como Pichu, Eevee, Riolu o Chansey) y ahorrar tiempo."
   },
   {
     "id": "OBJ-01-011",
@@ -172,8 +212,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás que captura con más facilidad Pokémon que evolucionan con la Piedra Lunar.",
-    "effect": "La Lunabola, en Hispanoamérica, o Luna Ball, en España (Moon Ball en inglés; ムーンボール Moon Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x4,0 si el Pokémon salvaje pertenece a una línea evolutiva que utiliza la Piedra Lunar (como Clefairy, Jigglypuff, Nidoran, Skitty o Munna). En el resto es x1,0.",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Amarillo.",
+      "Obtenible en subastas, recompensas de Pokédex o fabricación especial en juegos posteriores."
+    ],
+    "collector_notes": "En Pokémon Oro y Plata originales tenía un error de programación y buscaba erróneamente la Piedra Fuego; se corrigió a partir de HeartGold y SoulSilver."
   },
   {
     "id": "OBJ-01-012",
@@ -188,8 +232,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball especial utilizada en el Concurso de Captura de Bichos de la región de Johto.",
-    "effect": "La Competibola, en Hispanoamérica, o Competi Ball, en España (Sport Ball en inglés; コンペボール Compé Ball en japonés), llamada Parque Ball (Park Ball en inglés; パークボール Park Ball en japonés) antes de la quinta generación, es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x1,5 sobre el ratio de captura. Originalmente diseñada exclusivamente para el Concurso de Captura de Bichos.",
+    "locations": [
+      "Se entregan 20 unidades al participar en el Concurso de Captura de Bichos del Parque Nacional de Johto.",
+      "En Espada/Escudo y Escarlata/Púrpura puede fabricarse en el Cramobot o la Impresora de Objetos."
+    ],
+    "collector_notes": "Junto con la Safari Ball, es una de las Balls más raras y buscadas para coleccionismo de crianza."
   },
   {
     "id": "OBJ-01-013",
@@ -204,8 +252,12 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball algo distinta a las demás especialmente indicada para capturar Pokémon con tendencia a huir.",
-    "effect": "La Rapibola, en Hispanoamérica, o Rapid Ball, en España (Fast Ball en inglés; スピードボール Speed Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la segunda generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x4,0 si la estadística base de Velocidad del Pokémon salvaje es igual o superior a 100 puntos. Si es inferior, actúa como x1,0.",
+    "locations": [
+      "Fabricada por César (Kurt) en Pueblo Azalea entregándole un Bonguri Blanco.",
+      "Conseguible en subastas, recompensas de Pokédex o el Cramobot."
+    ],
+    "collector_notes": "En los juegos originales de Game Boy Color solo funcionaba con tres especies específicas (Magnemite, Grimer y Tangela) por un fallo de código."
   },
   {
     "id": "OBJ-01-014",
@@ -220,8 +272,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con los Pokémon de tipo Agua y Bicho.",
-    "effect": "La Mallabola, en Hispanoamérica, o Malla Ball, en España (Net Ball en inglés; ネットボール Net Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x3,5 (x3,0 antes de Gen VII) si el Pokémon salvaje posee el tipo Agua o el tipo Bicho (basta con que tenga uno de los dos). En el resto es x1,0.",
+    "locations": [
+      "A la venta en Tiendas Pokémon de zonas costeras o boscosas (como Ciudad Algaria o Pueblo Pradera) por 1000₽."
+    ],
+    "collector_notes": "Cubre dos de los tipos más abundantes de toda la Pokédex con una eficacia superior a la Ultra Ball."
   },
   {
     "id": "OBJ-01-015",
@@ -236,8 +291,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con los Pokémon que viven en el agua.",
-    "effect": "La Buceobola, en Hispanoamérica, o Buceo Ball, en España (Dive Ball en inglés; ダイブボール Bola Buceo en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x3,5 cuando te encuentras sobre el agua (usando Surf, pescando o haciendo Buceo). En tierra firme su multiplicador es de x1,0.",
+    "locations": [
+      "Disponible en Tiendas Pokémon de ciudades portuarias (como Ciudad Algaria, Ciudad Portual o Ciudad Azulona) por 1000₽."
+    ],
+    "collector_notes": "A diferencia de la Malla Ball, funciona con cualquier tipo de Pokémon siempre que el entorno del combate sea acuático."
   },
   {
     "id": "OBJ-01-016",
@@ -252,8 +310,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con los Pokémon salvajes de nivel bajo.",
-    "effect": "La Nidobola, en Hispanoamérica, o Nido Ball, en España (Nest Ball en inglés; ネストボール Nest Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Mejora la captura cuanto menor sea el nivel del oponente: alcanza su máximo de x4,0 frente a Pokémon de nivel 1 a 19, y baja gradualmente hasta quedarse en x1,0 a partir del nivel 30.",
+    "locations": [
+      "En venta en Tiendas Pokémon de pueblos iniciales o intermedios (como Pueblo Verdegal o Ciudad Vetusta) por 1000₽."
+    ],
+    "collector_notes": "Muy útil para capturar crías o evoluciones tempranas sin riesgo de debilitarlas de un golpe."
   },
   {
     "id": "OBJ-01-017",
@@ -268,8 +329,12 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con las especies de Pokémon ya capturadas.",
-    "effect": "La Acopiobola, en Hispanoamérica, o Acopio Ball, en España (Repeat Ball en inglés; リピートボール Repeat Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x3,5 (x3,0 antes de Gen VII) si la especie del Pokémon salvaje ya figura como registrada (capturada) en tu Pokédex. De lo contrario es x1,0.",
+    "locations": [
+      "A la venta en Tiendas Pokémon especializadas (como Ciudad Férrica, Ciudad Rocavelo o Ciudad Meseta) por 1000₽.",
+      "Muy utilizada para farmear ejemplares con buenas naturalezas, habilidades ocultas o Shiny."
+    ],
+    "collector_notes": "Es la herramienta más eficiente para completar el Living Dex o buscar variantes una vez tienes el primer ejemplar."
   },
   {
     "id": "OBJ-01-018",
@@ -284,8 +349,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás que va mejorando su rendimiento cuantas más acciones lleva a cabo el rival.",
-    "effect": "La Turnobola, en Hispanoamérica, o Turno Ball, en España (Timer Ball en inglés; タイマーボール Timer Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Aumenta su eficacia progresivamente cuanto más se alarga el combate: empieza en x1,0 en el turno 1 y sube +0,3x por cada turno hasta alcanzar el máximo de x4,0 en el turno 10.",
+    "locations": [
+      "Disponible en Tiendas Pokémon avanzadas de casi todas las regiones a partir de la tercera generación por 1000₽."
+    ],
+    "collector_notes": "La mejor alternativa tras la Veloz Ball para combates largos contra Pokémon legendarios resistentes."
   },
   {
     "id": "OBJ-01-019",
@@ -300,8 +368,12 @@
     "buy_price": 3000,
     "sell_price": 1500,
     "description": "Poké Ball acogedora que hace que los Pokémon salvajes capturados se vuelvan amistosos más rápido.",
-    "effect": "La Lujobola, en Hispanoamérica, o Lujo Ball, en España (Luxury Ball en inglés; ゴージャスボール Gorgeous Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Tiene un multiplicador de captura base de x1,0, pero duplica todos los puntos de amistad que gane el Pokémon mientras esté dentro de ella (al subir nivel, caminar o usar vitaminas).",
+    "locations": [
+      "A la venta en boutiques exclusivas y Tiendas Pokémon avanzadas por 3000₽ (es la Ball comprable más cara).",
+      "Recompensa frecuente en concursos, mansiones y misiones secundarias."
+    ],
+    "collector_notes": "Su acabado negro con detalles dorados y destellos rojos al salir la hacen muy popular para equipos competitivos."
   },
   {
     "id": "OBJ-01-020",
@@ -316,8 +388,12 @@
     "buy_price": 200,
     "sell_price": 100,
     "description": "Poké Ball algo singular que se creó para conmemorar algún acontecimiento.",
-    "effect": "La Honorbola, en Hispanoamérica, u Honor Ball, en España (Premier Ball en inglés; プレミアボール Premier Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la tercera generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador estándar de x1,0 idéntico al de una Poké Ball normal, diferenciándose únicamente por su diseño blanco conmemorativo.",
+    "locations": [
+      "Se recibe 1 unidad gratuita cada vez que compras 10 o más Poké Balls de un mismo tipo en una sola transacción.",
+      "En algunas tiendas especializadas de entregas recientes puede comprarse directamente por 200₽."
+    ],
+    "collector_notes": "Su animación minimalista blanca la convierte en la favorita de muchos jugadores para capturar Pokémon variocolor (Shiny) o legendarios."
   },
   {
     "id": "OBJ-01-021",
@@ -332,8 +408,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás especialmente indicada para capturar Pokémon salvajes por la noche.",
-    "effect": "La Ocasobola, en Hispanoamérica, u Ocaso Ball, en España (Dusk Ball en inglés; ダークボール Bola Oscura en japonés), es un tipo de Pokébola/Poké Ball introducida en la cuarta generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x3,0 (x3,5 entre cuarta y sexta generación) si el combate ocurre de noche o dentro de una cueva/lugar oscuro. De día al aire libre es x1,0.",
+    "locations": [
+      "En venta en Tiendas Pokémon de todas las regiones a partir de Sinnoh por 1000₽."
+    ],
+    "collector_notes": "Imprescindible para explorar cuevas y capturar Pokémon legendarios subterráneos."
   },
   {
     "id": "OBJ-01-022",
@@ -348,8 +427,11 @@
     "buy_price": 300,
     "sell_price": 150,
     "description": "Poké Ball curativa que restaura los PS y cura todos los problemas de estado de un Pokémon después de capturarlo.",
-    "effect": "La Sanabola, en Hispanoamérica, o Sana Ball, en España (Heal Ball en inglés; ヒールボール Bola Curación en japonés), es un tipo de Pokébola/Poké Ball introducida en la cuarta generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de captura estándar de x1,0, pero restaura por completo los PS, los PP de todos sus movimientos y cura cualquier problema de estado al capturarlo.",
+    "locations": [
+      "A la venta en Tiendas Pokémon de ciudades tempranas e intermedias desde Sinnoh en adelante por 300₽."
+    ],
+    "collector_notes": "Muy práctica al principio de la partida si llevas menos de 6 Pokémon en el equipo y quieres usar al recién capturado de inmediato."
   },
   {
     "id": "OBJ-01-023",
@@ -364,8 +446,11 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás cuyo índice de captura es mayor si se usa con los Pokémon salvajes antes de que estos te vean.",
-    "effect": "La Velozbola, en Hispanoamérica, o Veloz Ball, en España (Quick Ball en inglés; クイックボール Bola Veloz en japonés), es un tipo de Pokébola/Poké Ball introducida en la cuarta generación.",
-    "locations": []
+    "effect": "Aplica un altísimo multiplicador de x5,0 (x4,0 en cuarta generación) si se lanza en el primer turno del combate antes de realizar ninguna otra acción. A partir del segundo turno baja a x1,0.",
+    "locations": [
+      "Disponible en Tiendas Pokémon avanzadas de Sinnoh, Teselia, Kalos, Alola, Galar y Paldea por 1000₽."
+    ],
+    "collector_notes": "Considerada la Ball más eficiente del juego para completar la Pokédex rápidamente lanzándola nada más empezar el encuentro."
   },
   {
     "id": "OBJ-01-024",
@@ -380,8 +465,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "Poké Ball bastante singular que se creó para conmemorar alguna ocasión especial.",
-    "effect": "La Gloriabola, en Hispanoamérica, o Gloria Ball, en España (Cherish Ball en inglés; プレシャスボール Precious Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la cuarta generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador técnico de x1,0, aunque no se puede obtener ni lanzar dentro del juego normal.",
+    "locations": [
+      "Exclusiva de Pokémon repartidos mediante eventos oficiales de Nintendo/The Pokémon Company (Regalo Misterioso)."
+    ],
+    "collector_notes": "Al igual que la Master Ball, nunca se transmite por herencia al criar huevos."
   },
   {
     "id": "OBJ-01-025",
@@ -396,8 +484,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "Poké Ball especial utilizada dentro del Parque Compi.",
-    "effect": "La Parquebola, en Hispanoamérica, o Parque Ball, en España (Park Ball en inglés; パークボール Park Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la cuarta generación.",
-    "locations": []
+    "effect": "Captura sin fallar (multiplicador efectivo de x255) dentro del recinto del Parque Compi.",
+    "locations": [
+      "Entregada exclusivamente al participar en el minijuego de transferencia en el Parque Compi de Sinnoh y Johto."
+    ],
+    "collector_notes": "Al finalizar la captura en el Parque Compi, el Pokémon conserva la Poké Ball original con la que fue atrapado en Game Boy Advance."
   },
   {
     "id": "OBJ-01-026",
@@ -412,8 +503,12 @@
     "buy_price": 0,
     "sell_price": 1500,
     "description": "Poké Ball algo distinta a las demás que funciona especialmente bien con los Pokémon somnolientos.",
-    "effect": "La Ensueñobola, en Hispanoamérica, o Ensueño Ball, en España (Dream Ball en inglés; ドリームボール Dream Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la quinta generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x4,0 si el Pokémon salvaje se encuentra dormido (a partir de octava generación). En quinta generación actuaba con captura garantizada dentro del Bosque Nexo.",
+    "locations": [
+      "Originalmente exclusiva del Pokémon Dream World y el Bosque Nexo en Blanco y Negro.",
+      "En juegos modernos se consigue mediante recompensas de Pokédex, el Cramobot o la Impresora de Objetos."
+    ],
+    "collector_notes": "Muy valorada para coleccionismo por su estética rosada y su nube de humo al salir del combate."
   },
   {
     "id": "OBJ-01-027",
@@ -428,8 +523,12 @@
     "buy_price": 1000,
     "sell_price": 500,
     "description": "Poké Ball algo distinta a las demás con la que resulta difícil capturar Pokémon.",
-    "effect": "La Entebola, en Hispanoamérica, o Ente Ball, en España (Beast Ball en inglés; ウルトラボール Ultra Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la séptima generación.",
-    "locations": []
+    "effect": "Aplica un multiplicador de x5,0 cuando se utiliza contra un Ultraente, pero penaliza enormemente la captura de cualquier otro Pokémon reduciendo su ratio a x0,1.",
+    "locations": [
+      "Entregada por la Fundación Æther y la Policía Internacional en Alola (1000₽ en el Paraíso Æther).",
+      "En Galar y Paldea se consigue como premio único por completar la Pokédex o mediante fabricación especial."
+    ],
+    "collector_notes": "Capturar un Pokémon normal o legendario con su ratio x0,1 es uno de los mayores retos de prestigio entre coleccionistas."
   },
   {
     "id": "OBJ-01-028",
@@ -444,8 +543,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Versión artesanal antigua de la Poké Ball fabricada con madera y piedra guijarro, con un multiplicador base de x1,0.",
+    "locations": [
+      "Se fabrica en el banco de trabajo de Hisui combinando 1 Bonguri + 1 Guijarro, o se compra en Villa Jubileo por 100₽."
+    ],
+    "collector_notes": "Al capturar un Pokémon libera una pequeña nube de vapor por su válvula superior."
   },
   {
     "id": "OBJ-01-029",
@@ -460,8 +562,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Versión artesanal mejorada de Hisui con un multiplicador equivalente de x1,5 sobre el ratio de captura.",
+    "locations": [
+      "Se fabrica combinando 1 Bonguri + 1 Guijarro + 1 Hierro o se compra en Villa Jubileo al subir de rango de miembro."
+    ],
+    "collector_notes": "Cuenta con refuerzos metálicos en su mitad superior azulada."
   },
   {
     "id": "OBJ-01-030",
@@ -476,8 +581,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "La cápsula artesanal estándar más potente de la región de Hisui, con un multiplicador de x2,0.",
+    "locations": [
+      "Se fabrica con 1 Bonguri + 2 Hierros + 1 Guijarro o se adquiere en la tienda de Villa Jubileo en rangos altos."
+    ],
+    "collector_notes": "Presenta acabado oscuro con detalles dorados de estilo tradicional."
   },
   {
     "id": "OBJ-01-031",
@@ -492,8 +600,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "La cápsula más pesada de Hisui: su alcance es muy corto pero ofrece un multiplicador altísimo (x2,25) al pillar desprevenidos a Pokémon Alfa.",
+    "locations": [
+      "Se fabrica en Hisui con 1 Bonguri + 2 Hierros + 1 Guijarro Negro."
+    ],
+    "collector_notes": "Combinada con cebos y sigilo por la espalda, permite atrapar Pokémon Alfa de nivel alto sin iniciar combate."
   },
   {
     "id": "OBJ-01-032",
@@ -508,8 +619,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Evolución intermedia de la Peso Ball de Hisui con mayor masa y un multiplicador de x1,75 al golpear por sorpresa.",
+    "locations": [
+      "Se fabrica en Hisui combinando 1 Bonguri + 1 Guijarro Negro + 1 Hierro."
+    ],
+    "collector_notes": "Produce un impacto contundente que dificulta que el Pokémon rompa la cápsula."
   },
   {
     "id": "OBJ-01-033",
@@ -524,8 +638,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Ball pesada de corto alcance que cae rápido al lanzarla, pero aumenta mucho la eficacia si golpea a un Pokémon desprevenido por la espalda (x1,25).",
+    "locations": [
+      "Se fabrica en Hisui combinando 1 Bonguri + 1 Guijarro Negro."
+    ],
+    "collector_notes": "No sirve para lanzamientos lejanos, requiere acercarse sigilosamente usando hierba alta o bombas de humo."
   },
   {
     "id": "OBJ-01-034",
@@ -540,8 +657,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "La Ball aerodinámica definitiva de Hisui: alcanza distancias extremas en línea recta y aplica un multiplicador de x2,0.",
+    "locations": [
+      "Se fabrica en Hisui con 1 Bonguri + 2 Hierros + 1 Guijarro Celeste."
+    ],
+    "collector_notes": "Imprescindible para capturar Pokémon que vuelan a gran altura como Gyarados, Magnezone o Togekiss en las Laderas Corona."
   },
   {
     "id": "OBJ-01-035",
@@ -556,8 +676,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Ball aerodinámica ultraligera que vuela en línea recta y a gran distancia, ideal para alcanzar Pokémon voladores o lejanos (multiplicador base x1,0).",
+    "locations": [
+      "Se fabrica en Hisui usando 1 Bonguri + 1 Guijarro Celeste."
+    ],
+    "collector_notes": "Apenas sufre caída por gravedad al lanzarla fuera de combate."
   },
   {
     "id": "OBJ-01-036",
@@ -572,8 +695,11 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "",
-    "locations": []
+    "effect": "Versión mejorada de la Pluma Ball con mayor alcance y un multiplicador de captura equivalente a x1,5.",
+    "locations": [
+      "Se fabrica en Hisui combinando 1 Bonguri + 1 Guijarro Celeste + 1 Hierro."
+    ],
+    "collector_notes": "Muy eficaz para sorprender desde lejos a especies esquivas como Staravia o Togekiss."
   },
   {
     "id": "OBJ-01-037",
@@ -588,7 +714,10 @@
     "buy_price": 0,
     "sell_price": 0,
     "description": "",
-    "effect": "La Extrañabola, en Hispanoamérica, o Extraña Ball, en España (Strange Ball en inglés; ストレンジボール Strange Ball en japonés), es un tipo de Pokébola/Poké Ball introducida en la octava generación.",
-    "locations": []
+    "effect": "Ball especial de transición utilizada por el sistema para representar cápsulas antiguas o incompatibles entre distintas épocas.",
+    "locations": [
+      "No se puede comprar ni fabricar directamente; aparece automáticamente al transferir Pokémon entre Leyendas Pokémon: Arceus y otros títulos de Nintendo Switch."
+    ],
+    "collector_notes": "Muestra un color verde azulado translúcido y conserva internamente el registro de la Ball original de Hisui."
   }
 ]
