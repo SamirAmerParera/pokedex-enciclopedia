@@ -10569,5 +10569,50 @@
     },
     "legacy_id": "OBJ-02-011",
     "legacy_slug": "lastrange-ball"
+  },
+  {
+    "id": "OBJ-02-038",
+    "slug": "hisuian-poke-ball",
+    "nombre": "Poké Ball (Hisui)",
+    "asset": "assets/items/pokeballs/OBJ-02-038_hisuian-poke-ball.png",
+    "categoria": "Poké Ball",
+    "compra": null,
+    "venta": 50,
+    "modo_obtencion": "Se fabrica",
+    "generacion": "Generación VIII (Hisui — Leyendas Pokémon: Arceus)",
+    "condicion": "Poké Ball artesanal básica de Hisui sin modificadores especiales de captura o física.",
+    "obtencion": "Se fabrica en el banco de trabajo con 1 Apricorón y 1 Guijarro (o se compra en puestos de Villa Jubileo).",
+    "lore": "Esfera artesanal tradicional de Hisui fabricada con madera, metal y Apricorones.",
+    "juegos": []
+  },
+  {
+    "id": "OBJ-02-039",
+    "slug": "hisuian-great-ball",
+    "nombre": "Super Ball (Hisui)",
+    "asset": "assets/items/pokeballs/OBJ-02-039_hisuian-great-ball.png",
+    "categoria": "Poké Ball",
+    "compra": null,
+    "venta": 150,
+    "modo_obtencion": "Se fabrica",
+    "generacion": "Generación VIII (Hisui — Leyendas Pokémon: Arceus)",
+    "condicion": "Mayor ratio de captura que la Poké Ball (Hisui) estándar.",
+    "obtencion": "Se fabrica en el banco de trabajo con Apricorón, Guijarro y Mineral (tras desbloquear su receta).",
+    "lore": "Versión mejorada de la Poké Ball artesanal de Hisui con mayor eficacia de captura.",
+    "juegos": []
+  },
+  {
+    "id": "OBJ-02-040",
+    "slug": "hisuian-ultra-ball",
+    "nombre": "Ultra Ball (Hisui)",
+    "asset": "assets/items/pokeballs/OBJ-02-040_hisuian-ultra-ball.png",
+    "categoria": "Poké Ball",
+    "compra": null,
+    "venta": 300,
+    "modo_obtencion": "Se fabrica",
+    "generacion": "Generación VIII (Hisui — Leyendas Pokémon: Arceus)",
+    "condicion": "Alta eficacia de captura superior a la Super Ball (Hisui).",
+    "obtencion": "Se fabrica en el banco de trabajo con Apricorón, Guijarro y Mineral avanzado.",
+    "lore": "Poké Ball artesanal de máxima potencia en Hisui para especies difíciles.",
+    "juegos": []
   }
 ]
