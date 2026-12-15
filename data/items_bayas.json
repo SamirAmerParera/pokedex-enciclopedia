@@ -17,7 +17,7 @@
   {
     "id": "OBJ-01-051",
     "slug": "chesto-berry",
-    "nombre": "Baya Safre",
+    "nombre": "Baya Atania",
     "asset": "assets/items/bayas/OBJ-01-051_chesto-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -32,7 +32,7 @@
   {
     "id": "OBJ-01-052",
     "slug": "pecha-berry",
-    "nombre": "Baya Perasi",
+    "nombre": "Baya Meloc",
     "asset": "assets/items/bayas/OBJ-01-052_pecha-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -47,7 +47,7 @@
   {
     "id": "OBJ-01-053",
     "slug": "rawst-berry",
-    "nombre": "Baya Zanama",
+    "nombre": "Baya Safre",
     "asset": "assets/items/bayas/OBJ-01-053_rawst-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -77,7 +77,7 @@
   {
     "id": "OBJ-01-055",
     "slug": "leppa-berry",
-    "nombre": "Baya Ango",
+    "nombre": "Baya Zanama",
     "asset": "assets/items/bayas/OBJ-01-055_leppa-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -182,7 +182,7 @@
   {
     "id": "OBJ-01-062",
     "slug": "mago-berry",
-    "nombre": "Baya Mago",
+    "nombre": "Baya Ango",
     "asset": "assets/items/bayas/OBJ-01-062_mago-berry.png",
     "categoria": "Baya",
     "compra": null,
