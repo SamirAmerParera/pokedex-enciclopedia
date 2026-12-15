@@ -289,14 +289,14 @@
   },
   {
     "id": "OBJ-02-025",
-    "name": "Peso Ball",
+    "name": "Peso Ball (Hisui)",
     "slug": "laheavy-ball",
     "tag": "Poké Ball",
     "cost": null,
     "sell": null,
     "generation": "Generación VIII",
     "catch_rate": null,
-    "notes": null,
+    "notes": "Hisui",
     "obtained": false
   },
   {
@@ -325,14 +325,14 @@
   },
   {
     "id": "OBJ-02-028",
-    "name": "Poké Ball",
+    "name": "Poké Ball (Hisui)",
     "slug": "lapoke-ball",
     "tag": "Poké Ball",
     "cost": null,
     "sell": null,
     "generation": "Generación VIII",
     "catch_rate": null,
-    "notes": null,
+    "notes": "Hisui",
     "obtained": false
   },
   {
@@ -397,14 +397,14 @@
   },
   {
     "id": "OBJ-02-034",
-    "name": "Super Ball",
+    "name": "Super Ball (Hisui)",
     "slug": "lagreat-ball",
     "tag": "Poké Ball",
     "cost": null,
     "sell": null,
     "generation": "Generación VIII",
     "catch_rate": null,
-    "notes": null,
+    "notes": "Hisui",
     "obtained": false
   },
   {
@@ -433,14 +433,14 @@
   },
   {
     "id": "OBJ-02-037",
-    "name": "Ultra Ball",
+    "name": "Ultra Ball (Hisui)",
     "slug": "laultra-ball",
     "tag": "Poké Ball",
     "cost": null,
     "sell": null,
     "generation": "Generación VIII",
     "catch_rate": null,
-    "notes": null,
+    "notes": "Hisui",
     "obtained": false
   }
 ]
