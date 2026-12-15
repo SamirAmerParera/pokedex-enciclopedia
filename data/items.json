@@ -1276,9 +1276,11 @@
     "method": "Uso directo desde la bolsa sobre Scyther (en Paldea evoluciona a Kleavor directamente en el Biodomo).",
     "description": "Mineral volcanico oscuro y afilado como la obsidiana, exclusivo de la antigua region de Hisui. Transforma las guadanas de Scyther en hachas de piedra.",
     "locations": "Ladera Corona (Leyendas Pokemon: Arceus, dejado por Graveler salvajes) y Biodomo de Arandano (Area Canon).",
-    "id": "OBJ-03-025",
+    "id": "OBJ-04-144",
     "image_url": "https://raw.githubusercontent.com/SamirAmerParera/pokedex-enciclopedia/main/assets/items/evolution/OBJ-03-025_black-augurite.png",
-    "icon_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-augurite.png"
+    "icon_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/black-augurite.png",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-144_black-augurite.png"
   },
   {
     "code": "OBJ-03-026",
@@ -1567,5 +1569,656 @@
     "id": "OBJ-03-043",
     "image_url": "https://raw.githubusercontent.com/SamirAmerParera/pokedex-enciclopedia/main/assets/items/evolution/OBJ-03-043_ribbon-sweet.png",
     "icon_url": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/items/ribbon-sweet.png"
+  },
+  {
+    "id": "OBJ-04-096",
+    "name": "Mineral Evol",
+    "slug": "eviolite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-096_eviolite.png"
+  },
+  {
+    "id": "OBJ-04-097",
+    "name": "Gengarita",
+    "slug": "gengarite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-097_gengarite.png"
+  },
+  {
+    "id": "OBJ-04-098",
+    "name": "Gardevoirita",
+    "slug": "gardevoirite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-098_gardevoirite.png"
+  },
+  {
+    "id": "OBJ-04-099",
+    "name": "Ampharosita",
+    "slug": "ampharosite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-099_ampharosite.png"
+  },
+  {
+    "id": "OBJ-04-100",
+    "name": "Venusaurita",
+    "slug": "venusaurite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-100_venusaurite.png"
+  },
+  {
+    "id": "OBJ-04-101",
+    "name": "Charizardita X",
+    "slug": "charizardite-x",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-101_charizardite-x.png"
+  },
+  {
+    "id": "OBJ-04-102",
+    "name": "Blastoisita",
+    "slug": "blastoisinite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-102_blastoisinite.png"
+  },
+  {
+    "id": "OBJ-04-103",
+    "name": "Mewtwoita X",
+    "slug": "mewtwonite-x",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-103_mewtwonite-x.png"
+  },
+  {
+    "id": "OBJ-04-104",
+    "name": "Mewtwoita Y",
+    "slug": "mewtwonite-y",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-104_mewtwonite-y.png"
+  },
+  {
+    "id": "OBJ-04-105",
+    "name": "Blazikenita",
+    "slug": "blazikenite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-105_blazikenite.png"
+  },
+  {
+    "id": "OBJ-04-106",
+    "name": "Medichamita",
+    "slug": "medichamite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-106_medichamite.png"
+  },
+  {
+    "id": "OBJ-04-107",
+    "name": "Houndoomita",
+    "slug": "houndoominite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-107_houndoominite.png"
+  },
+  {
+    "id": "OBJ-04-108",
+    "name": "Aggronita",
+    "slug": "aggronite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-108_aggronite.png"
+  },
+  {
+    "id": "OBJ-04-109",
+    "name": "Banettita",
+    "slug": "banettite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-109_banettite.png"
+  },
+  {
+    "id": "OBJ-04-110",
+    "name": "Tyranitarita",
+    "slug": "tyranitarite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-110_tyranitarite.png"
+  },
+  {
+    "id": "OBJ-04-111",
+    "name": "Scizorita",
+    "slug": "scizorite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-111_scizorite.png"
+  },
+  {
+    "id": "OBJ-04-112",
+    "name": "Pinsirita",
+    "slug": "pinsirite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-112_pinsirite.png"
+  },
+  {
+    "id": "OBJ-04-113",
+    "name": "Aerodactylita",
+    "slug": "aerodactylite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-113_aerodactylite.png"
+  },
+  {
+    "id": "OBJ-04-114",
+    "name": "Lucarita",
+    "slug": "lucarionite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-114_lucarionite.png"
+  },
+  {
+    "id": "OBJ-04-115",
+    "name": "Abomasnowita",
+    "slug": "abomasite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-115_abomasite.png"
+  },
+  {
+    "id": "OBJ-04-116",
+    "name": "Kangaskhanita",
+    "slug": "kangaskhanite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-116_kangaskhanite.png"
+  },
+  {
+    "id": "OBJ-04-117",
+    "name": "Gyaradosita",
+    "slug": "gyaradosite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-117_gyaradosite.png"
+  },
+  {
+    "id": "OBJ-04-118",
+    "name": "Absolita",
+    "slug": "absolite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-118_absolite.png"
+  },
+  {
+    "id": "OBJ-04-119",
+    "name": "Charizardita Y",
+    "slug": "charizardite-y",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-119_charizardite-y.png"
+  },
+  {
+    "id": "OBJ-04-120",
+    "name": "Alakazamita",
+    "slug": "alakazite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-120_alakazite.png"
+  },
+  {
+    "id": "OBJ-04-121",
+    "name": "Heracrossita",
+    "slug": "heracronite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-121_heracronite.png"
+  },
+  {
+    "id": "OBJ-04-122",
+    "name": "Mawilita",
+    "slug": "mawilite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-122_mawilite.png"
+  },
+  {
+    "id": "OBJ-04-123",
+    "name": "Manectricita",
+    "slug": "manectite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-123_manectite.png"
+  },
+  {
+    "id": "OBJ-04-124",
+    "name": "Garchompita",
+    "slug": "garchompite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-124_garchompite.png"
+  },
+  {
+    "id": "OBJ-04-125",
+    "name": "Latiasita",
+    "slug": "latiasite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-125_latiasite.png"
+  },
+  {
+    "id": "OBJ-04-126",
+    "name": "Latiosita",
+    "slug": "latiosite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-126_latiosite.png"
+  },
+  {
+    "id": "OBJ-04-127",
+    "name": "Swampertita",
+    "slug": "swampertite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-127_swampertite.png"
+  },
+  {
+    "id": "OBJ-04-128",
+    "name": "Sceptilita",
+    "slug": "sceptilite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-128_sceptilite.png"
+  },
+  {
+    "id": "OBJ-04-129",
+    "name": "Sableynita",
+    "slug": "sablenite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-129_sablenite.png"
+  },
+  {
+    "id": "OBJ-04-130",
+    "name": "Altarianita",
+    "slug": "altarianite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-130_altarianite.png"
+  },
+  {
+    "id": "OBJ-04-131",
+    "name": "Galladita",
+    "slug": "galladite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-131_galladite.png"
+  },
+  {
+    "id": "OBJ-04-132",
+    "name": "Audinita",
+    "slug": "audinite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-132_audinite.png"
+  },
+  {
+    "id": "OBJ-04-133",
+    "name": "Metagrossita",
+    "slug": "metagrossite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-133_metagrossite.png"
+  },
+  {
+    "id": "OBJ-04-134",
+    "name": "Sharpedonita",
+    "slug": "sharpedonite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-134_sharpedonite.png"
+  },
+  {
+    "id": "OBJ-04-135",
+    "name": "Slowbronita",
+    "slug": "slowbronite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-135_slowbronite.png"
+  },
+  {
+    "id": "OBJ-04-136",
+    "name": "Steelixita",
+    "slug": "steelixite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-136_steelixite.png"
+  },
+  {
+    "id": "OBJ-04-137",
+    "name": "Pidgeotita",
+    "slug": "pidgeotite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-137_pidgeotite.png"
+  },
+  {
+    "id": "OBJ-04-138",
+    "name": "Glalita",
+    "slug": "glalitite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-138_glalitite.png"
+  },
+  {
+    "id": "OBJ-04-139",
+    "name": "Diancita",
+    "slug": "diancite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-139_diancite.png"
+  },
+  {
+    "id": "OBJ-04-140",
+    "name": "Cameruptita",
+    "slug": "cameruptite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-140_cameruptite.png"
+  },
+  {
+    "id": "OBJ-04-141",
+    "name": "Lopunnita",
+    "slug": "lopunnite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-141_lopunnite.png"
+  },
+  {
+    "id": "OBJ-04-142",
+    "name": "Salamencita",
+    "slug": "salamencite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-142_salamencite.png"
+  },
+  {
+    "id": "OBJ-04-143",
+    "name": "Beedrillita",
+    "slug": "beedrillite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-143_beedrillite.png"
+  },
+  {
+    "id": "OBJ-04-145",
+    "name": "Clefablita",
+    "slug": "clefablite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-145_clefablite.png"
+  },
+  {
+    "id": "OBJ-04-146",
+    "name": "Victreebelita",
+    "slug": "victreebelite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-146_victreebelite.png"
+  },
+  {
+    "id": "OBJ-04-147",
+    "name": "Starmita",
+    "slug": "starminite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-147_starminite.png"
+  },
+  {
+    "id": "OBJ-04-148",
+    "name": "Dragonitita",
+    "slug": "dragoninite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-148_dragoninite.png"
+  },
+  {
+    "id": "OBJ-04-149",
+    "name": "Meganiumita",
+    "slug": "meganiumite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-149_meganiumite.png"
+  },
+  {
+    "id": "OBJ-04-150",
+    "name": "Feraligatrita",
+    "slug": "feraligite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-150_feraligite.png"
+  },
+  {
+    "id": "OBJ-04-151",
+    "name": "Skarmorita",
+    "slug": "skarmorite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-151_skarmorite.png"
+  },
+  {
+    "id": "OBJ-04-152",
+    "name": "Froslassita",
+    "slug": "froslassite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-152_froslassite.png"
+  },
+  {
+    "id": "OBJ-04-153",
+    "name": "Heatranita",
+    "slug": "heatranite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-153_heatranite.png"
+  },
+  {
+    "id": "OBJ-04-154",
+    "name": "Darkrainita",
+    "slug": "darkranite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-154_darkranite.png"
+  },
+  {
+    "id": "OBJ-04-155",
+    "name": "Emboarita",
+    "slug": "emboarite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-155_emboarite.png"
+  },
+  {
+    "id": "OBJ-04-156",
+    "name": "Excadrillita",
+    "slug": "excadrite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-156_excadrite.png"
+  },
+  {
+    "id": "OBJ-04-157",
+    "name": "Scolipedita",
+    "slug": "scolipite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-157_scolipite.png"
+  },
+  {
+    "id": "OBJ-04-158",
+    "name": "Scraftita",
+    "slug": "scraftinite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-158_scraftinite.png"
+  },
+  {
+    "id": "OBJ-04-159",
+    "name": "Eelektrossita",
+    "slug": "eelektrossite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-159_eelektrossite.png"
+  },
+  {
+    "id": "OBJ-04-160",
+    "name": "Chandelurita",
+    "slug": "chandelurite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-160_chandelurite.png"
+  },
+  {
+    "id": "OBJ-04-161",
+    "name": "Chesnaughtita",
+    "slug": "chesnaughtite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-161_chesnaughtite.png"
+  },
+  {
+    "id": "OBJ-04-162",
+    "name": "Delphoxita",
+    "slug": "delphoxite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-162_delphoxite.png"
+  },
+  {
+    "id": "OBJ-04-163",
+    "name": "Greninjanita",
+    "slug": "greninjite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-163_greninjite.png"
+  },
+  {
+    "id": "OBJ-04-164",
+    "name": "Pyroarita",
+    "slug": "pyroarite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-164_pyroarite.png"
+  },
+  {
+    "id": "OBJ-04-165",
+    "name": "Floettita",
+    "slug": "floettite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-165_floettite.png"
+  },
+  {
+    "id": "OBJ-04-166",
+    "name": "Malamarita",
+    "slug": "malamarite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-166_malamarite.png"
+  },
+  {
+    "id": "OBJ-04-167",
+    "name": "Barbaraclita",
+    "slug": "barbaracite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-167_barbaracite.png"
+  },
+  {
+    "id": "OBJ-04-168",
+    "name": "Dragalgita",
+    "slug": "dragalgite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-168_dragalgite.png"
+  },
+  {
+    "id": "OBJ-04-169",
+    "name": "Hawluchanita",
+    "slug": "hawluchanite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-169_hawluchanite.png"
+  },
+  {
+    "id": "OBJ-04-170",
+    "name": "Zygardita",
+    "slug": "zygardite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-170_zygardite.png"
+  },
+  {
+    "id": "OBJ-04-171",
+    "name": "Drampanita",
+    "slug": "drampanite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-171_drampanite.png"
+  },
+  {
+    "id": "OBJ-04-172",
+    "name": "Zeraoranita",
+    "slug": "zeraorite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-172_zeraorite.png"
+  },
+  {
+    "id": "OBJ-04-173",
+    "name": "Falinksita",
+    "slug": "falinksite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-173_falinksite.png"
+  },
+  {
+    "id": "OBJ-04-174",
+    "name": "Raichunita X",
+    "slug": "raichunite-x",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-174_raichunite-x.png"
+  },
+  {
+    "id": "OBJ-04-175",
+    "name": "Raichunita Y",
+    "slug": "raichunite-y",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-175_raichunite-y.png"
+  },
+  {
+    "id": "OBJ-04-176",
+    "name": "Chimechita",
+    "slug": "chimechite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-176_chimechite.png"
+  },
+  {
+    "id": "OBJ-04-177",
+    "name": "Absolita Z",
+    "slug": "absolite-z",
+    "tag": "Megapiedra Z",
+    "image": "OBJ-04-177_absolite-z.png"
+  },
+  {
+    "id": "OBJ-04-178",
+    "name": "Staraptorita",
+    "slug": "staraptite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-178_staraptite.png"
+  },
+  {
+    "id": "OBJ-04-179",
+    "name": "Garchompita Z",
+    "slug": "garchompite-z",
+    "tag": "Megapiedra Z",
+    "image": "OBJ-04-179_garchompite-z.png"
+  },
+  {
+    "id": "OBJ-04-180",
+    "name": "Lucarita Z",
+    "slug": "lucarionite-z",
+    "tag": "Megapiedra Z",
+    "image": "OBJ-04-180_lucarionite-z.png"
+  },
+  {
+    "id": "OBJ-04-181",
+    "name": "Golurkita",
+    "slug": "golurkite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-181_golurkite.png"
+  },
+  {
+    "id": "OBJ-04-182",
+    "name": "Meowsticita",
+    "slug": "meowsticite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-182_meowsticite.png"
+  },
+  {
+    "id": "OBJ-04-183",
+    "name": "Crabominablita",
+    "slug": "crabominite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-183_crabominite.png"
+  },
+  {
+    "id": "OBJ-04-184",
+    "name": "Golisopodita",
+    "slug": "golisopite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-184_golisopite.png"
+  },
+  {
+    "id": "OBJ-04-185",
+    "name": "Magearnita",
+    "slug": "magearnite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-185_magearnite.png"
+  },
+  {
+    "id": "OBJ-04-186",
+    "name": "Scovillainita",
+    "slug": "scovillainite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-186_scovillainite.png"
+  },
+  {
+    "id": "OBJ-04-187",
+    "name": "Baxcaliburita",
+    "slug": "baxcalibrite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-187_baxcalibrite.png"
+  },
+  {
+    "id": "OBJ-04-188",
+    "name": "Tatsugirita",
+    "slug": "tatsugirinite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-188_tatsugirinite.png"
+  },
+  {
+    "id": "OBJ-04-189",
+    "name": "Glimmoranita",
+    "slug": "glimmoranite",
+    "tag": "Megapiedra",
+    "image": "OBJ-04-189_glimmoranite.png"
   }
 ]
