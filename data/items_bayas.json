@@ -17,7 +17,7 @@
   {
     "id": "OBJ-01-051",
     "slug": "chesto-berry",
-    "nombre": "Baya Safre",
+    "nombre": "Baya Atania",
     "asset": "assets/items/bayas/OBJ-01-051_chesto-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -32,7 +32,7 @@
   {
     "id": "OBJ-01-052",
     "slug": "pecha-berry",
-    "nombre": "Baya Perasi",
+    "nombre": "Baya Meloc",
     "asset": "assets/items/bayas/OBJ-01-052_pecha-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -47,7 +47,7 @@
   {
     "id": "OBJ-01-053",
     "slug": "rawst-berry",
-    "nombre": "Baya Zanama",
+    "nombre": "Baya Safre",
     "asset": "assets/items/bayas/OBJ-01-053_rawst-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -62,7 +62,7 @@
   {
     "id": "OBJ-01-054",
     "slug": "aspear-berry",
-    "nombre": "Baya Aranja",
+    "nombre": "Baya Perasi",
     "asset": "assets/items/bayas/OBJ-01-054_aspear-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -77,7 +77,7 @@
   {
     "id": "OBJ-01-055",
     "slug": "leppa-berry",
-    "nombre": "Baya Ango",
+    "nombre": "Baya Zanama",
     "asset": "assets/items/bayas/OBJ-01-055_leppa-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -92,7 +92,7 @@
   {
     "id": "OBJ-01-056",
     "slug": "oran-berry",
-    "nombre": "Baya Aranja (Oran)",
+    "nombre": "Baya Aranja",
     "asset": "assets/items/bayas/OBJ-01-056_oran-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -182,7 +182,7 @@
   {
     "id": "OBJ-01-062",
     "slug": "mago-berry",
-    "nombre": "Baya Ango (Mago)",
+    "nombre": "Baya Ango",
     "asset": "assets/items/bayas/OBJ-01-062_mago-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -677,7 +677,7 @@
   {
     "id": "OBJ-01-095",
     "slug": "rindo-berry",
-    "nombre": "Baya Rimoya",
+    "nombre": "Baya Tamar",
     "asset": "assets/items/bayas/OBJ-01-095_rindo-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -692,7 +692,7 @@
   {
     "id": "OBJ-01-096",
     "slug": "yache-berry",
-    "nombre": "Baya Yecana",
+    "nombre": "Baya Rimoya",
     "asset": "assets/items/bayas/OBJ-01-096_yache-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -752,7 +752,7 @@
   {
     "id": "OBJ-01-100",
     "slug": "coba-berry",
-    "nombre": "Baya Cobaba",
+    "nombre": "Baya Kouba",
     "asset": "assets/items/bayas/OBJ-01-100_coba-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -782,7 +782,7 @@
   {
     "id": "OBJ-01-102",
     "slug": "tanga-berry",
-    "nombre": "Baya Barrena",
+    "nombre": "Baya Yecana",
     "asset": "assets/items/bayas/OBJ-01-102_tanga-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -827,7 +827,7 @@
   {
     "id": "OBJ-01-105",
     "slug": "haban-berry",
-    "nombre": "Baya Haban",
+    "nombre": "Baya Anjiro",
     "asset": "assets/items/bayas/OBJ-01-105_haban-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -842,7 +842,7 @@
   {
     "id": "OBJ-01-106",
     "slug": "colbur-berry",
-    "nombre": "Baya Colbur",
+    "nombre": "Baya Dillo",
     "asset": "assets/items/bayas/OBJ-01-106_colbur-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -857,7 +857,7 @@
   {
     "id": "OBJ-01-107",
     "slug": "babiri-berry",
-    "nombre": "Baya Babiri",
+    "nombre": "Baya Baribá",
     "asset": "assets/items/bayas/OBJ-01-107_babiri-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -887,7 +887,7 @@
   {
     "id": "OBJ-01-109",
     "slug": "roseli-berry",
-    "nombre": "Baya Roseli",
+    "nombre": "Baya Hibis",
     "asset": "assets/items/bayas/OBJ-01-109_roseli-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -917,7 +917,7 @@
   {
     "id": "OBJ-01-111",
     "slug": "micle-berry",
-    "nombre": "Baya Chiri",
+    "nombre": "Baya Lagro",
     "asset": "assets/items/bayas/OBJ-01-111_micle-berry.png",
     "categoria": "Baya",
     "compra": null,
@@ -932,7 +932,7 @@
   {
     "id": "OBJ-01-112",
     "slug": "custap-berry",
-    "nombre": "Baya Custap",
+    "nombre": "Baya Chiri",
     "asset": "assets/items/bayas/OBJ-01-112_custap-berry.png",
     "categoria": "Baya",
     "compra": null,
