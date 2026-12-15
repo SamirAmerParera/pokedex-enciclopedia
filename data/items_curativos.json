@@ -197,7 +197,7 @@
   {
     "id": "OBJ-01-014",
     "slug": "pewter-crunchies",
-    "nombre": "Rokikos",
+    "nombre": "Barrita Plus",
     "asset": "assets/items/curativos/OBJ-01-014_pewter-crunchies.png",
     "categoria": "Medicina",
     "compra": 200,
@@ -227,7 +227,7 @@
   {
     "id": "OBJ-01-016",
     "slug": "lumiose-galette",
-    "nombre": "Crêpe Luminalia",
+    "nombre": "Pastelillo Luminalia",
     "asset": "assets/items/curativos/OBJ-01-016_lumiose-galette.png",
     "categoria": "Medicina",
     "compra": 350,
@@ -242,7 +242,7 @@
   {
     "id": "OBJ-01-017",
     "slug": "shalour-sable",
-    "nombre": "Galleta Yantra",
+    "nombre": "Sablé Yantra",
     "asset": "assets/items/curativos/OBJ-01-017_shalour-sable.png",
     "categoria": "Medicina",
     "compra": 350,
@@ -257,7 +257,7 @@
   {
     "id": "OBJ-01-018",
     "slug": "old-gateau",
-    "nombre": "Barrita Plus",
+    "nombre": "Pastel Antiguo",
     "asset": "assets/items/curativos/OBJ-01-018_old-gateau.png",
     "categoria": "Medicina",
     "compra": 200,
@@ -392,7 +392,7 @@
   {
     "id": "OBJ-01-027",
     "slug": "casteliacone",
-    "nombre": "Porcehelado",
+    "nombre": "Barrita Castelia",
     "asset": "assets/items/curativos/OBJ-01-027_casteliacone.png",
     "categoria": "Medicina",
     "compra": 100,
