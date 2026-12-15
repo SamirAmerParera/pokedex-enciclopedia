@@ -10614,5 +10614,20 @@
     "obtencion": "Se fabrica en el banco de trabajo con Apricorón, Guijarro y Mineral avanzado.",
     "lore": "Poké Ball artesanal de máxima potencia en Hisui para especies difíciles.",
     "juegos": []
+  },
+  {
+    "id": "OBJ-02-041",
+    "slug": "origin-ball",
+    "nombre": "Origen Ball",
+    "asset": "assets/items/pokeballs/OBJ-02-041_origin-ball.png",
+    "categoria": "Poké Ball",
+    "compra": null,
+    "venta": null,
+    "modo_obtencion": "Especial",
+    "generacion": "Generación VIII (Hisui — Leyendas Pokémon: Arceus)",
+    "condicion": "Poké Ball singular vinculada al clímax de la historia en Hisui (no tiene modificador de captura estándar como objeto de mochila).",
+    "obtencion": "Se obtiene dentro de la trama principal de Leyendas Pokémon: Arceus en el Templo Sinnoh / Monte Corona.",
+    "lore": "Esfera de diseño ancestral y aspecto místico asociada al origen de las leyendas y de los Pokémon singulares/legendarios de Hisui.",
+    "juegos": []
   }
 ]
