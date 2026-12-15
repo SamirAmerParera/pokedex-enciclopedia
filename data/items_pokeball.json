@@ -12,7 +12,8 @@
     "categoria": "Poké Ball",
     "compra": 200,
     "venta": 100,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 200 / Venta 100 en la mayoría de entregas principales (Gen I–IX, salvo títulos sin tienda estándar como Leyendas: Arceus, donde vale 100 / 50 en Villa Jubileo)."
   },
   {
     "slug": "great-ball",
@@ -27,7 +28,8 @@
     "categoria": "Poké Ball",
     "compra": 600,
     "venta": 300,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 600 / Venta 300 en tiendas de la mayoría de entregas principales (Gen I–IX)."
   },
   {
     "slug": "ultra-ball",
@@ -42,7 +44,8 @@
     "categoria": "Poké Ball",
     "compra": 1200,
     "venta": 600,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1200 / Venta 600 en la mayoría de entregas (800 en algunas tiendas de Gen I y 1200 en Gen III–IX)."
   },
   {
     "slug": "master-ball",
@@ -57,7 +60,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra en tienda; en los juegos donde puede venderse (como Gen V/VIII/IX), su valor de venta suele ser alto o especial según título, pero no tiene precio de tienda estándar."
   },
   {
     "slug": "safari-ball",
@@ -72,7 +76,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra con dinero en tienda; en juegos donde se puede vender (como Espada/Escudo o Escarlata/Púrpura) tiene valor de venta simbólico/fijo (ej. 100 o 500 según entrega)."
   },
   {
     "slug": "level-ball",
@@ -86,9 +91,10 @@
     "lore": "Cápsula artesanal de Johto tallada a partir de Bonguri Rojo, parte de la tradición previa a la producción industrial.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Rojo. Cómo se consiguen: recolectando Bonguris Rojos en los árboles de Johto (y/o mediante máquinas/cultivo en entregas compatibles) y entregándoselos a César (Kurt) en Pueblo Azalea para que la fabrique (suele tardar un día)."
+    "fabricacion": "Materiales: 1 Bonguri Rojo. Cómo se consiguen: recolectando Bonguris Rojos en los árboles de Johto (y/o mediante máquinas/cultivo en entregas compatibles) y entregándoselos a César (Kurt) en Pueblo Azalea para que la fabrique (suele tardar un día).",
+    "precios_juegos": "No se compra con dinero en tiendas normales (se fabrica con Bonguri Rojo en Oro/Plata/Cristal y HG/SS, o por recompensas/subastas); en entregas donde se vende (como Espada/Escudo o Escarlata/Púrpura) suele venderse por 150."
   },
   {
     "slug": "lure-ball",
@@ -102,9 +108,10 @@
     "lore": "Elaborada con Bonguri Azul, ligada a la pesca y a los entornos acuáticos de Johto.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Azul. Cómo se consiguen: recolectando Bonguris Azules en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Azul. Cómo se consiguen: recolectando Bonguris Azules en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Azul en Gen II y HG/SS); en juegos donde se admite venta en tienda (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "heavy-ball",
@@ -118,9 +125,10 @@
     "lore": "Forjada con Bonguri Negro para contener especies de gran masa corporal.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Negro. Cómo se consiguen: recolectando Bonguris Negros en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Negro. Cómo se consiguen: recolectando Bonguris Negros en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Negro en Gen II y HG/SS); en juegos donde se puede vender (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "love-ball",
@@ -134,9 +142,10 @@
     "lore": "Cápsula artesanal de Bonguri Rosa asociada a la afinidad y el vínculo entre ejemplares de la misma especie.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Rosa. Cómo se consiguen: recolectando Bonguris Rosas en los árboles de Johto y pidiéndosela a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Rosa. Cómo se consiguen: recolectando Bonguris Rosas en los árboles de Johto y pidiéndosela a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Rosa en Gen II y HG/SS); en juegos donde se puede vender (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "friend-ball",
@@ -150,9 +159,10 @@
     "lore": "Creada con Bonguri Verde para fomentar desde el primer momento la confianza del Pokémon capturado.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Verde. Cómo se consiguen: recolectando Bonguris Verdes en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Verde. Cómo se consiguen: recolectando Bonguris Verdes en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Verde en Gen II y HG/SS); en juegos donde se puede vender (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "moon-ball",
@@ -166,9 +176,10 @@
     "lore": "Tallada con Bonguri Amarillo y vinculada históricamente a las especies que evolucionan con Piedra Lunar.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Amarillo. Cómo se consiguen: recolectando Bonguris Amarillos en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Amarillo. Cómo se consiguen: recolectando Bonguris Amarillos en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Amarillo en Gen II y HG/SS); en juegos donde se puede vender (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "sport-ball",
@@ -182,8 +193,9 @@
     "lore": "Cápsula reglamentaria nacida para el Concurso de Captura de Bichos en Johto.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
-    "categoria_ref": "special-balls"
+    "venta": 150,
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra en tienda normal (Concurso de Bichos en Johto / recompensas en Gen VIII–IX); en juegos donde permite venta suele venderse por 150."
   },
   {
     "slug": "fast-ball",
@@ -197,9 +209,10 @@
     "lore": "Fabricada con Bonguri Blanco para interceptar especies veloces antes de que escapen.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
+    "venta": 150,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri Blanco. Cómo se consiguen: recolectando Bonguris Blancos en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
+    "fabricacion": "Materiales: 1 Bonguri Blanco. Cómo se consiguen: recolectando Bonguris Blancos en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea.",
+    "precios_juegos": "No se compra con dinero en tiendas normales (Bonguri Blanco en Gen II y HG/SS); en juegos donde se puede vender (Gen VIII–IX) suele venderse por 150."
   },
   {
     "slug": "net-ball",
@@ -214,7 +227,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde su debut en Rubí/Zafiro/Esmeralda (Gen III) hasta Gen IX."
   },
   {
     "slug": "dive-ball",
@@ -229,7 +243,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Rubí/Zafiro/Esmeralda (Gen III) hasta Gen IX."
   },
   {
     "slug": "nest-ball",
@@ -244,7 +259,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Rubí/Zafiro/Esmeralda (Gen III) hasta Gen IX."
   },
   {
     "slug": "repeat-ball",
@@ -259,7 +275,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Rubí/Zafiro/Esmeralda (Gen III) hasta Gen IX."
   },
   {
     "slug": "timer-ball",
@@ -274,7 +291,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Rubí/Zafiro/Esmeralda (Gen III) hasta Gen IX."
   },
   {
     "slug": "luxury-ball",
@@ -289,7 +307,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en tiendas/boutiques seleccionadas (ej. Escarlata/Púrpura o grandes almacenes según generación); en Gen III–IV era principalmente hallazgo/premio."
   },
   {
     "slug": "premier-ball",
@@ -302,9 +321,10 @@
     "obtencion": "Suele entregarse de cortesía al comprar varias Poké Ball normales o en tiendas concretas.",
     "lore": "Nació como edición conmemorativa de Devon S.A. y pasó a ser un obsequio clásico de tienda.",
     "categoria": "Poké Ball",
-    "compra": null,
+    "compra": 200,
     "venta": 100,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Venta 100 en casi todas las entregas; compra directa por 200 en Escarlata y Púrpura (Gen IX), mientras que en Gen III–VIII se obtenía de cortesía al comprar 10 Poké Balls."
   },
   {
     "slug": "dusk-ball",
@@ -319,7 +339,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Diamante/Perla/Platino (Gen IV) hasta Gen IX."
   },
   {
     "slug": "heal-ball",
@@ -334,7 +355,8 @@
     "categoria": "Poké Ball",
     "compra": 300,
     "venta": 150,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 300 / Venta 150 en Tiendas Pokémon desde Diamante/Perla/Platino (Gen IV) hasta Gen IX."
   },
   {
     "slug": "quick-ball",
@@ -349,7 +371,8 @@
     "categoria": "Poké Ball",
     "compra": 1000,
     "venta": 500,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en Tiendas Pokémon desde Diamante/Perla/Platino (Gen IV) hasta Gen IX."
   },
   {
     "slug": "cherish-ball",
@@ -364,7 +387,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra ni se suele vender en tienda (cápsula de evento/reparto oficial desde Gen IV)."
   },
   {
     "slug": "park-ball",
@@ -379,7 +403,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra ni se vende en tienda (uso exclusivo del Parque Compi en Gen IV)."
   },
   {
     "slug": "dream-ball",
@@ -393,8 +418,9 @@
     "lore": "Asociada a la investigación sobre los sueños y el Dream World en Teselia.",
     "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null,
-    "categoria_ref": "special-balls"
+    "venta": 150,
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra con dinero en tiendas normales; en entregas donde puede venderse (como Espada/Escudo o Escarlata/Púrpura) suele tener valor de venta de 150."
   },
   {
     "slug": "beast-ball",
@@ -407,9 +433,10 @@
     "obtencion": "Entregada durante la trama de Ultraentes o en recompensas/tiendas especiales.",
     "lore": "Desarrollada por la Fundación Æther en Alola para contener la energía de los Ultraentes.",
     "categoria": "Poké Ball especial",
-    "compra": null,
-    "venta": null,
-    "categoria_ref": "special-balls"
+    "compra": 1000,
+    "venta": 500,
+    "categoria_ref": "special-balls",
+    "precios_juegos": "Compra 1000 / Venta 500 en puntos donde se puede adquirir (como en Ultrasol/Ultraluna o tiendas especiales de entregas posteriores); en Sol/Luna era entrega de trama."
   },
   {
     "slug": "hisui-poke-ball",
@@ -425,7 +452,8 @@
     "compra": 100,
     "venta": 50,
     "categoria_ref": "standard-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro. Cómo se consiguen: los Bonguris y Guijarros se recogen en el entorno o se compran en el puesto de artesanía/tienda de Villa Jubileo; se fabrican en cualquier banco de trabajo (o se compran directamente en la tienda)."
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro. Cómo se consiguen: los Bonguris y Guijarros se recogen en el entorno o se compran en el puesto de artesanía/tienda de Villa Jubileo; se fabrican en cualquier banco de trabajo (o se compran directamente en la tienda).",
+    "precios_juegos": "Compra 100 / Venta 50 en la tienda de Villa Jubileo en Leyendas Pokémon: Arceus (Gen VIII)."
   },
   {
     "slug": "hisui-great-ball",
@@ -438,10 +466,11 @@
     "obtencion": "Se fabrica con materiales de Hisui o se compra al subir de rango.",
     "lore": "Versión mejorada con refuerzos metálicos desarrollada en Hisui para objetivos más resistentes.",
     "categoria": "Poké Ball (Hisui)",
-    "compra": null,
-    "venta": null,
+    "compra": 300,
+    "venta": 150,
     "categoria_ref": "standard-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro + 1 Trozo de Hierro. Cómo se consiguen: se obtienen recolectando en zonas de Hisui, rompiendo vetas minerales o comprándolos en Villa Jubileo; requiere desbloquear la receta de rango correspondiente en el banco de trabajo."
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro + 1 Trozo de Hierro. Cómo se consiguen: se obtienen recolectando en zonas de Hisui, rompiendo vetas minerales o comprándolos en Villa Jubileo; requiere desbloquear la receta de rango correspondiente en el banco de trabajo.",
+    "precios_juegos": "Compra 300 / Venta 150 en la tienda de Villa Jubileo en Leyendas Pokémon: Arceus (Gen VIII)."
   },
   {
     "slug": "hisui-ultra-ball",
@@ -454,10 +483,11 @@
     "obtencion": "Se fabrica con materiales avanzados en Hisui o se compra en rango alto.",
     "lore": "Culminación artesanal de la línea clásica en Hisui, antecedente estético de la Ultra Ball.",
     "categoria": "Poké Ball (Hisui)",
-    "compra": null,
-    "venta": null,
+    "compra": 600,
+    "venta": 300,
     "categoria_ref": "standard-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros + 2 Trozos de Hierro. Cómo se consiguen: recolectando materiales por las regiones de Hisui o comprándolos en Villa Jubileo y fabricándolos en banco de trabajo al alcanzar rangos avanzados del Equipo Galaxia."
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros + 2 Trozos de Hierro. Cómo se consiguen: recolectando materiales por las regiones de Hisui o comprándolos en Villa Jubileo y fabricándolos en banco de trabajo al alcanzar rangos avanzados del Equipo Galaxia.",
+    "precios_juegos": "Compra 600 / Venta 300 en la tienda de Villa Jubileo en Leyendas Pokémon: Arceus (Gen VIII)."
   },
   {
     "slug": "gigaton-ball",
@@ -473,7 +503,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "special-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Negros y Trozos de Hierro se extraen de depósitos minerales/rocas y se recolectan en Hisui (o se compran); se fabrica en banco de trabajo tras desbloquear la receta avanzada."
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Negros y Trozos de Hierro se extraen de depósitos minerales/rocas y se recolectan en Hisui (o se compran); se fabrica en banco de trabajo tras desbloquear la receta avanzada.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en el puesto de la tienda de Villa Jubileo."
   },
   {
     "slug": "leaden-ball",
@@ -489,7 +520,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "special-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Negros y Trozos de Hierro en expediciones por Hisui o comprando suministros en Villa Jubileo; se fabrica en banco de trabajo al subir de rango."
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Negros y Trozos de Hierro en expediciones por Hisui o comprando suministros en Villa Jubileo; se fabrica en banco de trabajo al subir de rango.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en la tienda de Villa Jubileo."
   },
   {
     "slug": "hisui-heavy-ball",
@@ -505,7 +537,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "apricorn-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Negro. Cómo se consiguen: recolectando Bonguris y Guijarros Negros en campo o comprándolos en Villa Jubileo; se fabrica en banco de trabajo desde etapas tempranas."
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Negro. Cómo se consiguen: recolectando Bonguris y Guijarros Negros en campo o comprándolos en Villa Jubileo; se fabrica en banco de trabajo desde etapas tempranas.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en la tienda de Villa Jubileo."
   },
   {
     "slug": "jet-ball",
@@ -521,7 +554,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "special-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Celestes y Trozos de Hierro se consiguen en depósitos minerales/recolección en Hisui o en tienda; se fabrica en banco de trabajo en rangos avanzados."
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Celestes y Trozos de Hierro se consiguen en depósitos minerales/recolección en Hisui o en tienda; se fabrica en banco de trabajo en rangos avanzados.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en la tienda de Villa Jubileo."
   },
   {
     "slug": "feather-ball",
@@ -537,7 +571,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "special-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Celeste. Cómo se consiguen: recolectando Bonguris y Guijarros Celestes en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo tras desbloquear su receta."
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Celeste. Cómo se consiguen: recolectando Bonguris y Guijarros Celestes en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo tras desbloquear su receta.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en la tienda de Villa Jubileo."
   },
   {
     "slug": "wing-ball",
@@ -553,7 +588,8 @@
     "compra": null,
     "venta": null,
     "categoria_ref": "special-balls",
-    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Celestes y Trozos de Hierro en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo al avanzar de rango."
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Celestes y Trozos de Hierro en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo al avanzar de rango.",
+    "precios_juegos": "No se compra en tienda en Leyendas Pokémon: Arceus (se fabrica en banco de trabajo); puede venderse en la tienda de Villa Jubileo."
   },
   {
     "slug": "strange-ball",
@@ -568,6 +604,7 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "precios_juegos": "No se compra ni se vende en tienda (cápsula de compatibilidad/transferencia en Pokémon HOME, DBPR y Leyendas: Arceus)."
   }
 ]
