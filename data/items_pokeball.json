@@ -87,7 +87,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Rojo. Cómo se consiguen: recolectando Bonguris Rojos en los árboles de Johto (y/o mediante máquinas/cultivo en entregas compatibles) y entregándoselos a César (Kurt) en Pueblo Azalea para que la fabrique (suele tardar un día)."
   },
   {
     "slug": "lure-ball",
@@ -102,7 +103,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Azul. Cómo se consiguen: recolectando Bonguris Azules en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "heavy-ball",
@@ -117,7 +119,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Negro. Cómo se consiguen: recolectando Bonguris Negros en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "love-ball",
@@ -132,7 +135,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Rosa. Cómo se consiguen: recolectando Bonguris Rosas en los árboles de Johto y pidiéndosela a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "friend-ball",
@@ -147,7 +151,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Verde. Cómo se consiguen: recolectando Bonguris Verdes en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "moon-ball",
@@ -162,7 +167,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Amarillo. Cómo se consiguen: recolectando Bonguris Amarillos en los árboles de Johto y entregándoselos a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "sport-ball",
@@ -192,7 +198,8 @@
     "categoria": "Poké Ball especial",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri Blanco. Cómo se consiguen: recolectando Bonguris Blancos en los árboles de Johto y llevándoselos a César (Kurt) en Pueblo Azalea."
   },
   {
     "slug": "net-ball",
@@ -417,7 +424,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": 100,
     "venta": 50,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro. Cómo se consiguen: los Bonguris y Guijarros se recogen en el entorno o se compran en el puesto de artesanía/tienda de Villa Jubileo; se fabrican en cualquier banco de trabajo (o se compran directamente en la tienda)."
   },
   {
     "slug": "hisui-great-ball",
@@ -432,7 +440,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro + 1 Trozo de Hierro. Cómo se consiguen: se obtienen recolectando en zonas de Hisui, rompiendo vetas minerales o comprándolos en Villa Jubileo; requiere desbloquear la receta de rango correspondiente en el banco de trabajo."
   },
   {
     "slug": "hisui-ultra-ball",
@@ -447,7 +456,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "standard-balls"
+    "categoria_ref": "standard-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros + 2 Trozos de Hierro. Cómo se consiguen: recolectando materiales por las regiones de Hisui o comprándolos en Villa Jubileo y fabricándolos en banco de trabajo al alcanzar rangos avanzados del Equipo Galaxia."
   },
   {
     "slug": "gigaton-ball",
@@ -462,7 +472,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Negros y Trozos de Hierro se extraen de depósitos minerales/rocas y se recolectan en Hisui (o se compran); se fabrica en banco de trabajo tras desbloquear la receta avanzada."
   },
   {
     "slug": "leaden-ball",
@@ -477,7 +488,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Negros + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Negros y Trozos de Hierro en expediciones por Hisui o comprando suministros en Villa Jubileo; se fabrica en banco de trabajo al subir de rango."
   },
   {
     "slug": "hisui-heavy-ball",
@@ -492,7 +504,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "apricorn-balls"
+    "categoria_ref": "apricorn-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Negro. Cómo se consiguen: recolectando Bonguris y Guijarros Negros en campo o comprándolos en Villa Jubileo; se fabrica en banco de trabajo desde etapas tempranas."
   },
   {
     "slug": "jet-ball",
@@ -507,7 +520,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 2 Trozos de Hierro. Cómo se consiguen: los Guijarros Celestes y Trozos de Hierro se consiguen en depósitos minerales/recolección en Hisui o en tienda; se fabrica en banco de trabajo en rangos avanzados."
   },
   {
     "slug": "feather-ball",
@@ -522,7 +536,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 1 Guijarro Celeste. Cómo se consiguen: recolectando Bonguris y Guijarros Celestes en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo tras desbloquear su receta."
   },
   {
     "slug": "wing-ball",
@@ -537,7 +552,8 @@
     "categoria": "Poké Ball (Hisui)",
     "compra": null,
     "venta": null,
-    "categoria_ref": "special-balls"
+    "categoria_ref": "special-balls",
+    "fabricacion": "Materiales: 1 Bonguri + 2 Guijarros Celestes + 1 Trozo de Hierro. Cómo se consiguen: recolectando Bonguris, Guijarros Celestes y Trozos de Hierro en Hisui o comprándolos en Villa Jubileo; se fabrica en banco de trabajo al avanzar de rango."
   },
   {
     "slug": "strange-ball",
