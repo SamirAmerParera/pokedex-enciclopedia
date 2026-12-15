@@ -9,9 +9,10 @@
     "condicion": "Sin modificadores; sirve como base de referencia para la fórmula de captura.",
     "obtencion": "Disponible desde el inicio en Tiendas Pokémon, entregas de personajes y rutas.",
     "lore": "Cápsula emblemática de la franquicia; su versión comercial moderna se asocia a Silph S.A. a partir de los métodos tradicionales con Bonguri.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 200,
-    "venta": 100
+    "venta": 100,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "great-ball",
@@ -23,9 +24,10 @@
     "condicion": "Multiplica por 1.5 la probabilidad base sin depender del tipo, nivel o entorno.",
     "obtencion": "Disponible en Tiendas Pokémon conforme avanzas en medallas o historia.",
     "lore": "Mejora directa de la Poké Ball estándar con carcasa reforzada y bandas azules para capturas más exigentes.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 600,
-    "venta": 300
+    "venta": 300,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "ultra-ball",
@@ -37,9 +39,10 @@
     "condicion": "Duplica el ratio de captura base en combate.",
     "obtencion": "Disponible en Tiendas Pokémon y centros comerciales en tramos avanzados y postgame.",
     "lore": "Estándar comercial de alta contención con carcasa oscura y franjas doradas en forma de 'H'.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1200,
-    "venta": 600
+    "venta": 600,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "master-ball",
@@ -51,9 +54,10 @@
     "condicion": "Atrapa cualquier Pokémon salvaje sin fallar.",
     "obtencion": "Entrega única o muy limitada en eventos clave de historia o recompensas especiales.",
     "lore": "Prototipo definitivo de Silph S.A. codiciado por el Team Rocket por su capacidad de asegurar cualquier captura sin fallo.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "safari-ball",
@@ -65,9 +69,10 @@
     "condicion": "Vinculada originalmente a la Zona Safari o a sistemas/recompensas de cada entrega.",
     "obtencion": "Entregada en la Zona Safari o mediante recompensas/máquinas especiales según el juego.",
     "lore": "Cápsula de camuflaje verde concebida para regular las capturas dentro de reservas naturales y Zonas Safari.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "level-ball",
@@ -79,9 +84,10 @@
     "condicion": "Mayor ratio cuanto mayor sea el nivel de tu Pokémon activo frente al Pokémon salvaje.",
     "obtencion": "Fabricada con Bonguri Rojo (César/Kurt en Johto) o conseguida mediante NPCs/premios.",
     "lore": "Cápsula artesanal de Johto tallada a partir de Bonguri Rojo, parte de la tradición previa a la producción industrial.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "lure-ball",
@@ -93,9 +99,10 @@
     "condicion": "Más eficaz al pescar o con Pokémon vinculados al agua según la generación.",
     "obtencion": "Fabricada con Bonguri Azul o entregada como recompensa/NPC según la edición.",
     "lore": "Elaborada con Bonguri Azul, ligada a la pesca y a los entornos acuáticos de Johto.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "heavy-ball",
@@ -107,9 +114,10 @@
     "condicion": "Más eficaz con Pokémon pesados y menos eficaz en los muy ligeros en generaciones clásicas.",
     "obtencion": "Fabricada con Bonguri Negro o conseguida en encargos/premios según el juego.",
     "lore": "Forjada con Bonguri Negro para contener especies de gran masa corporal.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "love-ball",
@@ -121,9 +129,10 @@
     "condicion": "Mayor efectividad si el objetivo es de la misma especie y sexo opuesto (según regla del juego).",
     "obtencion": "Fabricada con Bonguri Rosa o entregada como recompensa/evento.",
     "lore": "Cápsula artesanal de Bonguri Rosa asociada a la afinidad y el vínculo entre ejemplares de la misma especie.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "friend-ball",
@@ -135,9 +144,10 @@
     "condicion": "El Pokémon capturado comienza con un nivel de amistad base elevado.",
     "obtencion": "Fabricada con Bonguri Verde o entregada mediante NPCs y recompensas.",
     "lore": "Creada con Bonguri Verde para fomentar desde el primer momento la confianza del Pokémon capturado.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "moon-ball",
@@ -149,9 +159,10 @@
     "condicion": "Mayor ratio contra Pokémon de líneas evolutivas ligadas a la Piedra Lunar.",
     "obtencion": "Fabricada con Bonguri Amarillo o obtenida mediante recompensas/intercambios.",
     "lore": "Tallada con Bonguri Amarillo y vinculada históricamente a las especies que evolucionan con Piedra Lunar.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "sport-ball",
@@ -163,9 +174,10 @@
     "condicion": "Pensada originalmente para el Concurso de Bichos y disponible como recompensa en juegos posteriores.",
     "obtencion": "Entregada en el Concurso de Bichos o mediante recompensas/máquinas en ediciones compatibles.",
     "lore": "Cápsula reglamentaria nacida para el Concurso de Captura de Bichos en Johto.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "fast-ball",
@@ -177,9 +189,10 @@
     "condicion": "Mayor efectividad en Pokémon rápidos o propensos a huir según la generación.",
     "obtencion": "Fabricada con Bonguri Blanco o entregada como recompensa.",
     "lore": "Fabricada con Bonguri Blanco para interceptar especies veloces antes de que escapen.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "net-ball",
@@ -191,9 +204,10 @@
     "condicion": "Más eficaz contra Pokémon de tipo Agua o Bicho.",
     "obtencion": "Disponible en Tiendas Pokémon y centros comerciales en tramos intermedios.",
     "lore": "Desarrollada por Devon S.A. en Hoenn con un campo de contención adaptado a Pokémon de tipo Agua y Bicho.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "dive-ball",
@@ -205,9 +219,10 @@
     "condicion": "Más eficaz al bucear, pescar o surfear / en entornos acuáticos según la generación.",
     "obtencion": "Disponible en Tiendas Pokémon o zonas costeras según la entrega.",
     "lore": "Ingeniería de Devon S.A. pensada para operaciones subacuáticas y zonas marinas.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "nest-ball",
@@ -219,9 +234,10 @@
     "condicion": "Más eficaz cuanto menor sea el nivel del Pokémon salvaje.",
     "obtencion": "Disponible en Tiendas Pokémon desde fases tempranas e intermedias.",
     "lore": "Creada por Devon S.A. para facilitar la captura de ejemplares jóvenes o de nivel bajo.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "repeat-ball",
@@ -233,9 +249,10 @@
     "condicion": "Mayor efectividad si ya tienes registrada/capturada esa especie en la Pokédex.",
     "obtencion": "Disponible en Tiendas Pokémon una vez desbloqueada.",
     "lore": "Diseñada por Devon S.A. para agilizar la captura repetida de especies ya catalogadas.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "timer-ball",
@@ -247,9 +264,10 @@
     "condicion": "Aumenta su ratio conforme avanzan los turnos del combate.",
     "obtencion": "Disponible en Tiendas Pokémon en ciudades intermedias/avanzadas.",
     "lore": "Tecnología de Devon S.A. que acumula energía a medida que se alarga el enfrentamiento.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "luxury-ball",
@@ -261,9 +279,10 @@
     "condicion": "Aumenta más rápido la amistad/felicidad del Pokémon capturado.",
     "obtencion": "Disponible en grandes almacenes/tiendas seleccionadas o como hallazgo/recompensa.",
     "lore": "Cápsula de alta gama de Devon S.A. con interior confortable para maximizar el bienestar del Pokémon.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "premier-ball",
@@ -275,9 +294,10 @@
     "condicion": "Ratio estándar (1x); valorada por su diseño blanco conmemorativo.",
     "obtencion": "Suele entregarse de cortesía al comprar varias Poké Ball normales o en tiendas concretas.",
     "lore": "Nació como edición conmemorativa de Devon S.A. y pasó a ser un obsequio clásico de tienda.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": null,
-    "venta": 100
+    "venta": 100,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "dusk-ball",
@@ -289,9 +309,10 @@
     "condicion": "Más eficaz de noche o dentro de cuevas y espacios oscuros.",
     "obtencion": "Disponible en Tiendas Pokémon en tramos intermedios/avanzados.",
     "lore": "Optimizada para entornos de poca luz, cavernas y encuentros nocturnos.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "heal-ball",
@@ -303,9 +324,10 @@
     "condicion": "Restaura PS, PP y problemas de estado del Pokémon al capturarlo.",
     "obtencion": "Disponible en Tiendas Pokémon desde etapas tempranas.",
     "lore": "Integra un sistema de recuperación inmediata al capturar para cuidar al Pokémon desde el primer instante.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 300,
-    "venta": 150
+    "venta": 150,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "quick-ball",
@@ -317,9 +339,10 @@
     "condicion": "Máxima efectividad si se lanza en el primer turno del combate.",
     "obtencion": "Disponible en Tiendas Pokémon en ciudades intermedias y avanzadas.",
     "lore": "Diseñada para capturas rápidas al inicio del encuentro antes de que el combate se prolongue.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball",
     "compra": 1000,
-    "venta": 500
+    "venta": 500,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "cherish-ball",
@@ -331,9 +354,10 @@
     "condicion": "Ratio estándar; asociada a Pokémon de evento o repartos oficiales.",
     "obtencion": "Exclusiva de eventos y distribuciones oficiales.",
     "lore": "Cápsula ceremonial roja con detalles oscuros reservada para entregas especiales y conmemorativas.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "park-ball",
@@ -345,9 +369,10 @@
     "condicion": "Específica para la mecánica del Parque Compi / transferencia de su generación.",
     "obtencion": "Entregada dentro del Parque Compi / actividad correspondiente.",
     "lore": "Cápsula dorada utilizada para recuperar y reunir Pokémon transferidos desde ediciones anteriores.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "dream-ball",
@@ -359,9 +384,10 @@
     "condicion": "Ligada al Mundo de los Sueños en Gen V o a Pokémon dormidos / recompensas en entregas posteriores.",
     "obtencion": "Vinculada al Nexo Entrelazado o a recompensas/eventos según el juego.",
     "lore": "Asociada a la investigación sobre los sueños y el Dream World en Teselia.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "beast-ball",
@@ -373,9 +399,10 @@
     "condicion": "Muy baja efectividad con Pokémon comunes y muy alta con Ultraentes.",
     "obtencion": "Entregada durante la trama de Ultraentes o en recompensas/tiendas especiales.",
     "lore": "Desarrollada por la Fundación Æther en Alola para contener la energía de los Ultraentes.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "hisui-poke-ball",
@@ -387,9 +414,10 @@
     "condicion": "Permite captura directa en el mapa o en combate; rinde mejor en sigilo.",
     "obtencion": "Se fabrica en banco de trabajo con Bonguri y Guijarro o se compra en Villa Jubileo.",
     "lore": "Cápsula artesanal de madera y hierro creada en la antigua Hisui por el Equipo Galaxia y el Profesor Lavender.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": 100,
-    "venta": 50
+    "venta": 50,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "hisui-great-ball",
@@ -401,9 +429,10 @@
     "condicion": "Mejora la tasa de captura artesanal respecto a la Poké Ball de Hisui.",
     "obtencion": "Se fabrica con materiales de Hisui o se compra al subir de rango.",
     "lore": "Versión mejorada con refuerzos metálicos desarrollada en Hisui para objetivos más resistentes.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "hisui-ultra-ball",
@@ -415,9 +444,10 @@
     "condicion": "Alta eficacia artesanal en Hisui para especies de mayor nivel o Pokémon Alfa.",
     "obtencion": "Se fabrica con materiales avanzados en Hisui o se compra en rango alto.",
     "lore": "Culminación artesanal de la línea clásica en Hisui, antecedente estético de la Ultra Ball.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "standard-balls"
   },
   {
     "slug": "gigaton-ball",
@@ -429,9 +459,10 @@
     "condicion": "Pesada y de corto alcance; gran bonus al lanzar por la espalda sin ser visto.",
     "obtencion": "Se fabrica en Hisui con Bonguri, Guijarros Negros y Trozos de Hierro.",
     "lore": "Variante pesada de máxima masa en Hisui, diseñada para emboscadas a corta distancia.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "leaden-ball",
@@ -443,9 +474,10 @@
     "condicion": "Pesada y con caída pronunciada; eficaz en lanzamientos cercanos y sigilosos.",
     "obtencion": "Se fabrica en Hisui con Bonguri, Guijarros Negros y Hierro.",
     "lore": "Cápsula pesada intermedia de Hisui reforzada con mineral oscuro.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "hisui-heavy-ball",
@@ -457,9 +489,10 @@
     "condicion": "En Hisui favorece capturas sigilosas a corta distancia sin ser detectado.",
     "obtencion": "Se fabrica en Hisui con Bonguri y Guijarro Negro.",
     "lore": "Pensada para los exploradores que se acercan ocultos entre la vegetación de Hisui.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "apricorn-balls"
   },
   {
     "slug": "jet-ball",
@@ -471,9 +504,10 @@
     "condicion": "Trayectoria muy recta y largo alcance para objetivos lejanos o voladores.",
     "obtencion": "Se fabrica en Hisui con Bonguri, Guijarros Celestes y Hierro.",
     "lore": "Cápsula aerodinámica de Hisui tallada con piedra celeste para tiros de largo alcance.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "feather-ball",
@@ -485,9 +519,10 @@
     "condicion": "Mayor alcance y menor caída que las Balls estándar de Hisui.",
     "obtencion": "Se fabrica en Hisui con Bonguri y Guijarro Celeste.",
     "lore": "Ligera y de largo alcance, creada para alcanzar especies lejanas o en vuelo en Hisui.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "wing-ball",
@@ -499,9 +534,10 @@
     "condicion": "Mejora alcance y eficacia respecto a la Pluma Ball.",
     "obtencion": "Se fabrica en Hisui con Bonguri, Guijarros Celestes y Hierro.",
     "lore": "Evolución de la Pluma Ball con mayor estabilidad y alcance para zonas elevadas de Hisui.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball (Hisui)",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   },
   {
     "slug": "strange-ball",
@@ -513,8 +549,9 @@
     "condicion": "Aparece al transferir Pokémon entre juegos donde la Ball original no existe.",
     "obtencion": "Se genera al transferir Pokémon mediante Pokémon HOME entre títulos incompatibles.",
     "lore": "Cápsula de compatibilidad entre épocas y regiones que conserva al Pokémon cuando su Ball nativa no está disponible.",
-    "categoria": "Poké Balls",
+    "categoria": "Poké Ball especial",
     "compra": null,
-    "venta": null
+    "venta": null,
+    "categoria_ref": "special-balls"
   }
 ]
